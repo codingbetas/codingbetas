@@ -23,7 +23,7 @@ I build production-grade scalable systems, microservices, and AI/ML pipelines. I
 * **[Distributed Task System](https://github.com/codingbetas/distributed-task-system)** - Celery, RabbitMQ, and Docker task queue with fault-tolerant workers.
 
 #### 🌐 Backend & APIs
-* **[SaaS Subscription System]([YOUR_SAAS_REPOSITORY_URL](https://github.com/codingbetas/saas-subscription-system))** - Full-stack SaaS billing platform featuring Razorpay integration, HMAC-SHA256 webhook verification, idempotent payment workflows, transactional outbox, PostgreSQL row-level locking, Redis rate limiting, and an AI-powered System Architect Studio.
+* **[SaaS Subscription System](https://github.com/codingbetas/saas-subscription-system)** - Full-stack SaaS billing platform featuring Razorpay integration, HMAC-SHA256 webhook verification, idempotent payment workflows, transactional outbox, PostgreSQL row-level locking, Redis rate limiting, and an AI-powered System Architect Studio.
 * **[Atoma — Booking Backend](https://github.com/codingbetas/beautician-booking)** - Concurrency-safe booking API with JWT authentication, three-role RBAC, a five-state booking machine, Redis distributed locking, and 23 pytest tests.
 * **[SnapURL](https://github.com/codingbetas/snapurl-url-shortener)** - Full-stack URL shortener with Redis caching, custom aliases, TTL expiration, rate limiting, atomic click analytics, and live Vercel/Render deployment.
 * **[Real-Time Chat Backend](https://github.com/codingbetas/chat-backend)** - Real-time messaging backend using FastAPI WebSockets, JWT authentication, PostgreSQL persistence, and stateful connection management.
