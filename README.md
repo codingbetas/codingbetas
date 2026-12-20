@@ -61,7 +61,7 @@ I build production-grade scalable systems, microservices, and AI/ML pipelines. I
 ### 📫 Connect with me
 - **LinkedIn:** [Himanshu Rathod](https://www.linkedin.com/in/himanshu-rathod-5815991bb/)
 - **Email:** [codewithhr@gmail.com](mailto:codewithhr@gmail.com)
-- **Portfolio:** [https://himanshu-portfolio-murex-rho.vercel.app/](https://himanshu-backend.vercel.app/))
+- **Portfolio:** [https://himanshu-backend.vercel.app/](https://himanshu-backend.vercel.app/))
 
 ---
 
