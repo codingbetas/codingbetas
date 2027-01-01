@@ -6,7 +6,7 @@ I build concurrency-safe backend systems: distributed locking, idempotent paymen
 
 ---
 
-### 🚀 Featured Projects (6 canonical)
+### 🚀 Featured Projects 
 
 * **[SaaS Subscription System](https://github.com/codingbetas/saas-subscription-system)** — Live Vercel + Render. Razorpay checkout + HMAC-SHA256 webhook verification, transactional outbox, idempotency-key middleware with PostgreSQL row-level locking, Redis rate limiting, JWT RBAC, and an AI System Architect studio.
 * **[Atoma — Booking Backend](https://github.com/codingbetas/beautician-booking)** — Live Render API. JWT + 3-role RBAC, 5-state booking state machine, Redis distributed locking verified by a concurrent test, 23 pytest tests.
